@@ -36,6 +36,18 @@ The project uses the following business data domains:
 
 ### 1. Sales Performance Dashboard
 
+Analyses total sales, net sales, gross profit, gross profit margin, sales returns, product performance and monthly sales trends.
+
+![Sales Performance Dashboard](PowerBI/dashboard-sales-performance.png)
+
+### 2. Customer & Collection Analysis Dashboard
+
+Analyses payment entries, invoice amounts, outstanding balances, customer activity and monthly collection trends.
+
+![Customer & Collection Analysis Dashboard](PowerBI/dashboard-customer-collection.png)
+
+### 1. Sales Performance Dashboard
+
 Analyses:
 
 - Total Sales and Net Sales
