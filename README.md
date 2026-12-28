@@ -1,9 +1,6 @@
 # Azure-FMCG-Analytics-Project
 End-to-end FMCG analytics project using SQL Server, Azure Data Lake Storage Gen2, Azure Synapse Analytics, PySpark and Power BI.
 
-
-# Azure FMCG Analytics Project
-
 ## Project Overview
 
 An end-to-end FMCG analytics project designed to transform sales and customer ledger data into meaningful business insights using Microsoft Azure, SQL Server, PySpark and Power BI.
