@@ -19,8 +19,13 @@ The project covers data extraction, cloud storage, data transformation, analytic
 
 ## Project Architecture
 
-SQL Server → Azure Data Lake Storage Gen2 → Azure Synapse Analytics (PySpark) → Gold Analytical Tables → Power BI Dashboards
+The project follows an end-to-end Azure data analytics architecture.
 
+![Azure FMCG Analytics Architecture](Architecture/azure-architecture.png)
+
+**Data Flow:**
+
+SQL Server → Azure Data Lake Storage Gen2 (Bronze) → Azure Synapse Analytics with PySpark (Silver) → Gold Analytical Tables → Power BI Dashboards
 ## Data Sources
 
 The project uses the following business data domains:
