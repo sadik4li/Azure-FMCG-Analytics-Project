@@ -21,7 +21,7 @@ The project covers data extraction, cloud storage, data transformation, analytic
 
 The project follows an end-to-end Azure data analytics architecture.
 
-![Azure FMCG Analytics Architecture](Architecture/azure-architecture.png)
+![Azure FMCG Analytics Architecture](https://github.com/sadik4li/Azure-FMCG-Analytics-Project/blob/main/Architecture/Azure%20FMCG%20Analytics%20Architecture.png)
 
 **Data Flow:**
 
