@@ -38,7 +38,7 @@ The project uses the following business data domains:
 
 Analyses total sales, net sales, gross profit, gross profit margin, sales returns, product performance and monthly sales trends.
 
-![Sales Performance Dashboard](PowerBI/dashboard-sales-performance.png)
+![Sales Performance Dashboard](https://github.com/sadik4li/Azure-FMCG-Analytics-Project/blob/main/dashboard-sales-performance.png)
 
 ### 2. Customer & Collection Analysis Dashboard
 
