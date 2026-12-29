@@ -44,7 +44,7 @@ Analyses total sales, net sales, gross profit, gross profit margin, sales return
 
 Analyses payment entries, invoice amounts, outstanding balances, customer activity and monthly collection trends.
 
-![Customer & Collection Analysis Dashboard](https://github.com/sadik4li/Azure-FMCG-Analytics-Project/blob/main/dashboard-customer-collection.png)
+![Customer & Collection Analysis Dashboard](https://github.com/sadik4li/Azure-FMCG-Analytics-Project/blob/main/dashboard/dashboard-customer-collection.png)
 
 ### 1. Sales Performance Dashboard
 
