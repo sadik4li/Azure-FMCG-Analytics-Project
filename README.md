@@ -51,6 +51,13 @@ Analyses payment entries, invoice amounts, outstanding balances, customer activi
 
 ![Customer & Collection Analysis Dashboard](https://github.com/sadik4li/Azure-FMCG-Analytics-Project/blob/main/dashboard/dashboard-customer-collection.png)
 
+## 📄 Dashboard PDF Reports
+
+You can view or download the complete Power BI dashboard reports below:
+
+- [Sales Performance Dashboard (PDF)](PowerBI/Sales-Performance-Dashboard.pdf)
+- [Customer & Collection Analysis Dashboard (PDF)](PowerBI/Customer-Collection-Dashboard.pdf)
+
 ### 1. Sales Performance Dashboard
 
 Analyses:
